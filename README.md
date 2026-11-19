@@ -60,6 +60,7 @@ A curated list of tools, tutorials, examples and others related to the great fre
 
 - [blender-addons](https://blender-addons.org/) - free and paid add-on.
 - [blender-archipack](https://blender-archipack.org) free addon (with paid version) for architechture included in blender.
+- [Wiro AI 3D Generator](https://github.com/wiroai/Wiro-Blender) - free add-on for text to 3D, image to 3D and prompt-made textures in the 3D Viewport sidebar, plus any of the 1,000+ hosted AI models in the Wiro AI catalog (runs need a paid Wiro AI API key).
 
 ## Youtube
 
